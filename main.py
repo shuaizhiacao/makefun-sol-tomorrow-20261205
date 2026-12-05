@@ -5,7 +5,7 @@ from pathlib import Path
 # Locked baseline: 2026-12-06 point forecast, dump mean-reversion, named invalidation.
 ENTRY = (
     "SOL/USD 62 on 2026-12-06: after a -16.6% dump to ~57.5, "
-    "mean-reversion and short covering bounce toward 62. "
+    "mean-reversion plus short covering bounce to 62. "
     "Invalidation: if 54 breaks, continuation new low."
 )
 
